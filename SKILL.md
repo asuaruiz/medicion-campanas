@@ -111,7 +111,8 @@ hecho marcado, como registro de lo que quedó configurado.
 
 ## 5. Publicar el artifact
 
-Carga la skill `artifact-design` antes de escribir el HTML. Tratamiento **utilitario y
+Si tienes disponible la skill `artifact-design`, cárgala antes de escribir el HTML; es opcional.
+Si no puedes publicar artifacts, guarda el runbook como archivo `.html`. Tratamiento **utilitario y
 pulido**: sin hero, sin animaciones; la tipografía y el espaciado hacen el trabajo. Paleta y
 tipografías propias del tema del proyecto, nunca las de por defecto.
 

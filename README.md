@@ -15,7 +15,18 @@ Creada por **Andrea Suárez — El Atajo** ([elatajo.app](https://elatajo.app)).
 - Con Claude in Chrome puede montarlo en el navegador: tú inicias sesión con Google y Facebook, y das el sí antes de crear, aceptar o publicar.
 - Entrega una guía paso a paso con casillas y botones para copiar.
 
+## Así se ve la guía que entrega
+
+Ejemplo con datos ficticios.
+
+![Guía de ejemplo: ficha técnica, progreso y primeras recetas](ejemplo/guia-1.png)
+![Guía de ejemplo: etiquetas con botón de copiar y atribución](ejemplo/guia-2.png)
+
 ## Instalar
+
+**Descarga directa:** baja el ZIP de la [última versión](https://github.com/asuaruiz/medicion-campanas/releases/latest) y descomprímelo en `~/.claude/skills/`.
+
+**Con git:**
 
 ```bash
 git clone https://github.com/asuaruiz/medicion-campanas.git ~/.claude/skills/medicion-campanas
@@ -25,6 +36,14 @@ Abre Claude Code en la carpeta de tu proyecto.
 
 ## Usar
 
+Escribe en Claude Code:
+
+```
+/medicion-campanas
+```
+
+O pídelo con tus palabras:
+
 ```
 Usa la skill medicion-campanas y monta la medición de mi sitio.
 ```
@@ -32,6 +51,13 @@ Usa la skill medicion-campanas y monta la medición de mi sitio.
 Para el modo navegador necesitas la extensión [Claude in Chrome](https://claude.com/chrome) y activarla con `/chrome`.
 
 Revisa en la vista previa de Tag Manager antes de publicar.
+
+## Dependencias
+
+- **Obligatorio:** Claude Code.
+- **Opcional:** Claude in Chrome, para el modo navegador.
+- **Opcional:** la skill `artifact-design`, para el diseño de la guía.
+- **Opcional:** Node, Playwright y Google Chrome, para `scripts/verificar-datalayer.mjs`.
 
 ## Licencia
 
